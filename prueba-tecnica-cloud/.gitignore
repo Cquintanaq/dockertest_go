@@ -1,0 +1,8 @@
+# Entornos y Secretos
+.env
+
+# Binarios de Go
+api-server
+
+# Directorios de sistema y editores
+.vscode/
